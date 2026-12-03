@@ -10,7 +10,6 @@ Modest Magic Individualized is a (work in progress) mod add-on to Modest Magic, 
 
 It also adds compatibility between some mods, including:
 - Create
-- Twilight Forest
 - Farmer's Delight
 - Vanilla Backport
 - Dungeons & Taverns
