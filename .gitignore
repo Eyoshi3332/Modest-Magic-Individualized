@@ -38,3 +38,6 @@ run/
 **/src/generated/**/.cache/
 repo/
 !**/src/**/repo/
+
+### the thing that fucks over intelliJ's AI slop machine ###
+.noai
