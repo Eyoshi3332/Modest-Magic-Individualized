@@ -1,6 +1,6 @@
 No AI was used or is planned to be used in the making of this mod.
-
 Please do not make forks of this mod that use AI in *ANY* capacity.
+Mods that use AI are NOT planned to have compatibility. Please do not ask me to add compatibility to a mod that uses AI.
 
 Modest Magic Individualized
 =======
