@@ -16,7 +16,6 @@ It also adds compatibility between some mods, including:
 - Spartan Weaponry Unofficial
 - Spartan Shields Unofficial
 - Dimensional Doors
-- Create: Rail Grinding
 - The Bygone
 - Estrogen
 
