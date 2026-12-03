@@ -13,8 +13,6 @@ It also adds compatibility between some mods, including:
 - Farmer's Delight
 - Dungeons & Taverns
 - Ars Nouveau
-- Spartan Weaponry Unofficial
-- Spartan Shields Unofficial
 - Dimensional Doors
 - The Bygone
 - Estrogen
