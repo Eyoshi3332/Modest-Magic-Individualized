@@ -87,13 +87,75 @@ A mod that reworks Modest Magic to individualize unique enchantments!
     side="BOTH"
     reason="Modest Magic: Individualized is made for 1.21.1. Please update to this version!"
 
+
+# Depedency List (mods that are optional and required and stuff
+
+# Modest Magic: Required
 [[dependencies.${mod_id}]]
 modId="modestmagic"
 type="required"
 # This version range declares a minimum of the current minecraft version up to but not including the next major version
 ordering="AFTER"
 side="BOTH"
-reason="Modest Magic is required for Modest Magic: Individualized to work. Uninstall the mod, or please install Modest Magic here: https://modrinth.com/mod/modest-magic"
+reason="Modest Magic is required for Modest Magic: Individualized to work. Please install Modest Magic here: https://modrinth.com/mod/modest-magic"
+
+
+# Create: Optional (temporarily required)
+[[dependencies.${mod_id}]]
+modId="create"
+type="required"
+ordering="AFTER"
+side="BOTH"
+reason="Create is (currently) required for Modest Magic: Individualized to work. Please install Create here: https://modrinth.com/mod/create"
+
+# Farmer's Delight: Optional (temporarily required)
+[[dependencies.${mod_id}]]
+modId="farmersdelight"
+type="required"
+ordering="AFTER"
+side="BOTH"
+reason="Farmer's Delight is (currently) required for Modest Magic: Individualized to work. Please install Farmer's Delight here: https://modrinth.com/mod/farmers-delight"
+
+# Dungeons and Taverns: Optional (temporarily required)
+[[dependencies.${mod_id}]]
+modId="mr_dungeons_andtaverns"
+type="required"
+ordering="AFTER"
+side="BOTH"
+reason="Dungeons and Taverns is (currently) required for Modest Magic: Individualized to work. Please install Dungeons and Taverns here: https://modrinth.com/datapack/dungeons-and-taverns"
+
+# Ars Nouveau: Optional (temporarily required)
+[[dependencies.${mod_id}]]
+modId="ars_nouveau"
+type="required"
+ordering="AFTER"
+side="BOTH"
+reason="Ars Nouveau is (currently) required for Modest Magic: Individualized to work. Please install Ars Nouveau here: https://modrinth.com/mod/ars-nouveau"
+
+# Dimensional Doors: Optional (temporarily required)
+[[dependencies.${mod_id}]]
+modId="dimdoors"
+type="required"
+ordering="AFTER"
+side="BOTH"
+reason="Dimensional Doors is (currently) required for Modest Magic: Individualized to work. Please install Dimensional Doors here: https://modrinth.com/mod/dimensionaldoors"
+
+# The Bygone: Optional (temporarily required)
+[[dependencies.${mod_id}]]
+modId="bygone"
+type="required"
+ordering="AFTER"
+side="BOTH"
+reason="The Bygone is (currently) required for Modest Magic: Individualized to work. Please install The Bygone here: https://modrinth.com/mod/bygone"
+
+# Estrogen: Optional (temporarily required)
+[[dependencies.${mod_id}]]
+modId="bygone"
+type="required"
+ordering="AFTER"
+side="BOTH"
+reason="Estrogen is (currently) required for Modest Magic: Individualized to work. Please install Estrogen here: https://modrinth.com/mod/estrogen"
+
 
 # Features are specific properties of the game environment, that you may want to declare you require. This example declares
 # that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't
