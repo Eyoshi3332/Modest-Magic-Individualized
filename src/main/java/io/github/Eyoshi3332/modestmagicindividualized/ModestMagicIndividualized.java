@@ -71,7 +71,7 @@ public class ModestMagicIndividualized {
             event.accept(ModItems.CURSED_ENCHANTING_TABLET);
 
             // Slates
-            event.accept(ModItems.SPRAYING_SLATE);
+            event.accept(ModItems.SPRAYING_TABLET);
 
             // Blessed Tablets
             event.accept(ModItems.LIMITLESS_TABLET);

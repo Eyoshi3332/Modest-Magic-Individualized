@@ -29,7 +29,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.CURSED_ENCHANTING_TABLET);
 
                         // Slates
-                        output.accept(ModItems.SPRAYING_SLATE);
+                        output.accept(ModItems.SPRAYING_TABLET);
 
                         // Blessed Tablets
                         output.accept(ModItems.LIMITLESS_TABLET);

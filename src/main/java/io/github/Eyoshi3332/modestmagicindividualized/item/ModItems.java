@@ -25,7 +25,7 @@ public class ModItems {
 
 
     // Slates
-    public static final DeferredItem<Item> SPRAYING_SLATE = ITEMS.register("spraying_slate",
+    public static final DeferredItem<Item> SPRAYING_TABLET = ITEMS.register("spraying_tablet",
             () -> new Item(new Item.Properties().component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true).rarity(Rarity.UNCOMMON)));
 
     // Blessed Tablets

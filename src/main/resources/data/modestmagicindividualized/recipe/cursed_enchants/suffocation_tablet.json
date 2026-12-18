@@ -1,0 +1,12 @@
+{
+  "type": "modestmagic:tablet_smithing",
+  "template": {
+    "item": "modestmagicindividualized:suffocation_tablet"
+  },
+  "base": {
+    "tag": "modestmagic:enchantable/tablets"
+  },
+  "enchantments": [
+    "bygone:suffocating_curse"
+  ]
+}

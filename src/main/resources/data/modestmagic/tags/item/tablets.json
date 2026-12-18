@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "modestmagicindividualized:spraying_slate",
-    "modestmagicindividualized:limiting_tablet",
+    "modestmagicindividualized:spraying_tablet",
+    "modestmagicindividualized:limitless_tablet",
     "modestmagicindividualized:solarizing_tablet",
     "modestmagicindividualized:everlasting_tablet",
     "modestmagicindividualized:enduring_tablet",
@@ -10,6 +10,10 @@
     "modestmagicindividualized:inner_eye_tablet",
     "modestmagicindividualized:tolerance_tablet",
     "modestmagicindividualized:rest_wings_tablet",
-    "modestmagicindividualized:impervious_tablet"
+    "modestmagicindividualized:impervious_tablet",
+    "modestmagicindividualized:binding_tablet",
+    "modestmagicindividualized:vanishing_tablet",
+    "modestmagicindividualized:famine_tablet",
+    "modestmagicindividualized:suffocation_tablet"
   ]
 }
